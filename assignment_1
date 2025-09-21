@@ -1,0 +1,24 @@
+import numpy as np
+
+# Define the 2x2 arrays
+A = np.array([[4, 6],
+              [12, 15]])
+
+B = np.array([[5, 8],
+              [17, 28]])
+
+# Elementwise addition
+add_result = A + B
+
+# Elementwise multiplication
+multiply_result = A * B
+
+# Matrix product
+matrix_product = A @ B
+
+# Print the results
+print("A:\n", A)
+print("B:\n", B)
+print("Elementwise Addition (A + B):\n", add_result)
+print("Elementwise Multiplication (A * B):\n", multiply_result)
+print("Matrix Product (A @ B):\n", matrix_product)
